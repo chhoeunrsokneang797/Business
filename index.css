@@ -1,0 +1,153 @@
+a {
+  text-decoration: none;
+}
+.logo {
+  font-weight: bold;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+.navbar {
+  padding: 1rem 0rem;
+  position: fixed;
+  width: 100%;
+  z-index: 1000;
+  background-color: #fff;
+  top: 0;
+  left: 0;
+  box-shadow: 0px 0px 20px 0px grey;
+}
+.hamburger-icon {
+  border: none;
+  color: #fff;
+}
+.line {
+  background-color: gray;
+  width: 50px;
+  height: 2px;
+}
+.main-line {
+  background-color: #37517e;
+  height: 4px;
+}
+.subTitle {
+  font-size: 1rem;
+  color: gray;
+  font-weight: 400;
+}
+.section-title {
+  color: #37517e;
+}
+.main-section {
+  background-color: #37517e;
+  width: 100%;
+  height: 100vh;
+}
+.main-section-container {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+.main-section-container h2 {
+  font-family: sans-serif;
+  color: white;
+  font-weight: bolder;
+}
+.main-section-container p {
+  font-family: sans-serif;
+  color: white;
+  opacity: 0.7;
+}
+
+/* ==== about=============== */
+.about-right {
+  overflow: hidden;
+}
+.about-right img {
+  cursor: pointer;
+  transition: 0.5s;
+}
+.about-right img:hover {
+  transform: rotate(10deg) scale(1.1);
+}
+/* -----service-------- */
+.service-box {
+  height: 100%;
+  padding: 30px;
+  text-align: center;
+  transition: 0.5s;
+  border-radius: 5px;
+  cursor: pointer;
+  box-shadow: 0px 0px 30px rgba(1, 41, 112, 0.08);
+}
+.service-box:hover {
+  transform: scale(1.1);
+}
+.service-box:hover .fa-solid {
+  color: #37517e;
+}
+.fa-solid {
+  background-color: rgb(169, 163, 163);
+  font-size: 2rem;
+  padding: 1rem;
+  border-radius: 2rem;
+  color: rgb(0, 132, 255);
+  transition: color 0.5s;
+}
+
+/* ==== project============== */
+.project-box {
+  overflow: hidden;
+  position: relative;
+  height: 20rem;
+}
+.project-box img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.5s;
+}
+.box-cover{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 10;
+  transition: 0.5s;
+  opacity: 0;
+}
+.project-box:hover img {
+  transform: scale(1.1);
+  filter: blur(2px);
+}
+.project-box:hover .box-cover{
+  opacity: 1;
+}
+
+/* ==== contact============== */
+.content-left img{
+ transition: .5s;
+}
+.content-left img:hover{
+ transform: scale(.9);
+}
+
+/* ==== footer============== */
+.footer-end{
+  width: 100%;
+  height: 100%;
+  background-color: #37517e;
+}
+.underline{
+  color: #fff;
+}
+.underline li a{
+  text-decoration: none;
+  color: white;
+}
